@@ -1,0 +1,29 @@
+# environment.yml
+
+name: sql-buddy-env
+channels:
+  - defaults
+  - conda-forge # Importante para paquetes de IA y ciencia de datos
+
+dependencies:
+  # Python Core
+  - python=3.12 # Especificamos la versión de Python
+
+  # Dependencias de Python instaladas vía pip (para LangChain y Gradio)
+  - pip
+  - pip:
+      # Dependencias de LangChain/LangGraph/OpenAI
+      - langchain-core
+      - langchain-community
+      - langchain-chroma
+      - langchain-openai
+      - langgraph
+      - python-dotenv
+      
+      # Dependencias de Observabilidad
+      - langsmith  # <--- AGREGADO: Para trazabilidad y observabilidad
+
+      # Dependencias de Datos y UI
+      - pandas
+      - gradio
+      - tabulate

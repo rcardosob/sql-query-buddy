@@ -1,0 +1,16 @@
+# .gitignore
+
+# Entornos virtuales
+.venv
+__pycache__/
+*.pyc
+venv/
+sql-buddy-env/
+
+# Archivos de datos generados
+*.db
+chroma_db/
+retail_commerce.db
+
+# Claves de API y secretos
+.env
